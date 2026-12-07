@@ -110,7 +110,7 @@ mrdevilFca(loginData, {
 ## Credits
 
 - **MR DEVIL** - Owner & Developer
-- Based on the original RDX-FCA by Sardar RDX (MIT License)
+
 
 ## License
 
